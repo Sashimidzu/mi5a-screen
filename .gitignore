@@ -1,0 +1,10 @@
+.DS_Store
+bin/
+obj/
+tmp/
+output/*
+!output/pdf/
+.vs/
+.idea/
+*.user
+*.log

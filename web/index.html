@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>mi5a • Трансляция</title><link rel="stylesheet" href="/style.css"><link rel="icon" href="data:,"></head>
+<body>
+<header>
+  <strong><i></i>mi5a</strong><span class="divider"></span><span id="role">Подключение…</span>
+  <div class="space"></div><span id="demo" hidden>Деморежим</span>
+  <span id="people" title="Зрители"></span><button id="copy" title="Скопировать адрес для зрителей"></button>
+</header>
+<main>
+<aside hidden>
+  <h2>Источники</h2>
+  <div class="tabs"><button id="real">Мониторы</button><button id="fake">Демо</button></div>
+  <div id="choices"></div>
+  <div id="settings">
+  <h2>Трансляция</h2>
+  <label>Частота кадров<select id="fps"><option>5</option><option selected>10</option><option>15</option><option>20</option><option>30</option></select></label>
+  <label id="qLabel">Качество JPEG <output>75%</output><input type="range" min="20" max="95" step="5" value="75"></label>
+  </div>
+  <p id="note"></p>
+</aside>
+<section>
+  <div class="top"><h1>Общий эфир</h1><span id="status">Подключение</span><time></time><div class="space"></div>
+  <div class="tabs"><button id="grid" title="Сетка" aria-label="Сетка"></button><button id="focus" title="Фокус" aria-label="Фокус"></button></div></div>
+  <div id="stage"></div>
+  <div id="message" role="alert"></div>
+  <footer>
+    <button id="view" title="Открыть страницу зрителя" hidden></button>
+    <button id="toggle" hidden></button>
+    <button id="full" title="На весь экран"></button>
+  </footer>
+</section>
+</main>
+<div id="toast" role="status" hidden></div>
+<script src="/app.js"></script></body></html>
